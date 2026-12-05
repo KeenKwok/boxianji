@@ -1,3 +1,14 @@
+- id: "20261211-chengdu-fangcunzhijian-lichan-lizhenxian-guqin"
+  date: "2026-12-11"
+  city: "成都"
+  title: "方寸之间·李婵、李贞铉古琴音乐会"
+  performers:
+    - "李婵"
+    - "李贞铉"
+  instruments:
+    - "古琴"
+  link: "https://mp.weixin.qq.com/s/RTu4k7B2MeGZf2M3V7TanA"
+
 - id: "20261211-shanghai-zhengyunjiangnan-2-hefongshaohua-guzheng"
   date: "2026-12-11"
   city: "上海"

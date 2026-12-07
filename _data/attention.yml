@@ -1,3 +1,15 @@
+- id: "20261212-chongqing-shiguangdezhehen-yuyuan-kuangjunhong-flute-guitar"
+  date: "2026-12-12"
+  city: "重庆"
+  title: "《时光的折痕》长笛与吉他二重奏"
+  performers:
+    - "于渊"
+    - "匡俊宏"
+  instruments:
+    - "长笛"
+    - "吉他"
+  link: "https://mp.weixin.qq.com/s/bSEMhBru4iusNWtbLIyNtQ"
+
 - id: "20261212-shanghai-sumeng-bru-guitar-accordion"
   date: "2026-12-12"
   city: "上海"

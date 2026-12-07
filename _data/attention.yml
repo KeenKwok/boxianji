@@ -1,3 +1,15 @@
+- id: "20261212-shanghai-sumeng-bru-guitar-accordion"
+  date: "2026-12-12"
+  city: "上海"
+  title: "苏萌与布吕·吉他与手风音乐会"
+  performers:
+    - "苏萌"
+    - "费利西安·布吕"
+  instruments:
+    - "吉他"
+    - "手风琴"
+  link: "https://mp.weixin.qq.com/s/llKUrhff9XmUtVGlgVBzQA"
+
 - id: "20261212-guangzhou-xiazhidazhe-jinguo-wuxia"
   date: "2026-12-12"
   city: "广州"

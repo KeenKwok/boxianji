@@ -1,3 +1,25 @@
+- id: "20261212-beijing-jazz-awakening-swedish-guitar-duo"
+  date: "2026-12-12"
+  city: "北京"
+  title: "《爵醒时刻》瑞典吉他二重奏"
+  performers:
+    - "Emil Ernebro"
+    - "Lucas Brar"
+  instruments:
+    - "吉他"
+  link: "https://mp.weixin.qq.com/s/zaNJ6P62NEfgGRj9_hnHLw"
+
+- id: "20261213-shanghai-jazz-awakening-swedish-guitar-duo"
+  date: "2026-12-13"
+  city: "上海"
+  title: "《爵醒时刻》瑞典吉他二重奏"
+  performers:
+    - "Emil Ernebro"
+    - "Lucas Brar"
+  instruments:
+    - "吉他"
+  link: "https://mp.weixin.qq.com/s/zaNJ6P62NEfgGRj9_hnHLw"
+
 - id: "20261212-chongqing-shiguangdezhehen-yuyuan-kuangjunhong-flute-guitar"
   date: "2026-12-12"
   city: "重庆"

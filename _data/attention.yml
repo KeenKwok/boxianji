@@ -1,3 +1,16 @@
+- id: "20261213-shanghai-harp-saxophone-recital-echo-duo"
+  date: "2026-12-13"
+  city: "上海"
+  title: "竖琴与萨克斯二重奏音乐会"
+  performers:
+    - "回声二重奏"
+    - "陈妤颖"
+    - "许广雳"
+  instruments:
+    - "竖琴"
+    - "萨克斯"
+  link: "https://mp.weixin.qq.com/s/yf5fyDtzc2G0X7_BstK1UQ"
+
 - id: "20261214-taipei-tigf2026-new-generation-ii-inoi-okamoto-guitar"
   date: "2026-12-14"
   city: "台北"

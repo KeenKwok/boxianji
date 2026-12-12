@@ -1,3 +1,17 @@
+- id: "20261219-beijing-coloursofbrazil-yangxuefei-bluenote"
+  date: "2026-12-19"
+  city: "北京"
+  title: "「多彩巴西」杨雪霏遇见 Redis Cobas Hinojosa & Victor Bastidas 古典吉他拉丁爵士音乐会"
+  performers:
+    - "杨雪霏"
+    - "Redis Cobas Hinojosa"
+    - "邵哈哈"
+  instruments:
+    - "吉他"
+    - "低音提琴"
+    - "打击乐"
+  link: "https://mp.weixin.qq.com/s/58WJCbOD3cfqDV2k8jLy9w"
+
 - id: "20261219-nanjing-wuyebali-sumeng-bru-guitar-accordion"
   date: "2026-12-19"
   city: "南京"

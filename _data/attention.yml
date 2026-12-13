@@ -1,3 +1,20 @@
+- id: "20261220-beijing-xianchengqianqiu-jiwei-guzheng"
+  date: "2026-12-20"
+  city: "北京"
+  title: "“弦承千秋”古筝名曲名家音乐会"
+  performers:
+    - "吉炜"
+    - "范赛赛"
+    - "栾景旭"
+    - "岳宸如"
+    - "杨千烨"
+    - "王梓硕"
+  instruments:
+    - "古筝"
+    - "钢琴"
+    - "打击乐"
+  link: "https://mp.weixin.qq.com/s/sTcZBk-UzxxIkXrzT6M5pw"
+
 - id: "20261219-beijing-coloursofbrazil-yangxuefei-bluenote"
   date: "2026-12-19"
   city: "北京"

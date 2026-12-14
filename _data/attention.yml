@@ -1,3 +1,13 @@
+- id: "20261220-beijing-liuxianyishijie-yangxuefei-bluenote"
+  date: "2026-12-20"
+  city: "北京"
+  title: "烛光里·《六弦，一世界》"
+  performers:
+    - "杨雪霏"
+  instruments:
+    - "吉他"
+  link: "https://mp.weixin.qq.com/s/S8fphzRotyJ6RpHLOqi43A"
+
 - id: "20261221-xiamen-gulangyuxinnianyinyuehui-yeshengmin"
   date: "2026-12-21"
   city: "厦门"

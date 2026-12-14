@@ -1,3 +1,22 @@
+- id: "20261221-xiamen-gulangyuxinnianyinyuehui-yeshengmin"
+  date: "2026-12-21"
+  city: "厦门"
+  title: "鼓浪屿新年音乐会·叶登民古典吉他"
+  performers:
+    - "景焕"
+    - "赵坤宇"
+    - "叶登民"
+    - "章奥哲"
+    - "廖昌永"
+    - "男中音"
+    - "中国交响乐团"
+  instruments:
+    - "吉他"
+    - "小提琴"
+    - "男中音"
+    - "交响乐团"
+  link: "https://mp.weixin.qq.com/s/Xb_nL5TKy7D4tnvz_sMhrA"
+
 - id: "20261220-beijing-xianchengqianqiu-jiwei-guzheng"
   date: "2026-12-20"
   city: "北京"

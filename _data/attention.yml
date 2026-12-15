@@ -1,3 +1,22 @@
+- id: "20261225-guangzhou-zhengyuyaobai-jazz-night-overthinking"
+  date: "2026-12-25"
+  city: "广州"
+  title: "筝与摇摆·爵士之夜"
+  performers:
+    - "深思方醒 Overthinking"
+    - "榅渡思 Undes"
+    - "刘醒"
+    - "麦佩雯"
+    - "李冠诺"
+    - "老白"
+  instruments:
+    - "古筝"
+    - "键盘"
+    - "贝斯"
+    - "鼓"
+    - "萨克斯"
+  link: "https://mp.weixin.qq.com/s/ejsrUdL3ea5DerxUTl-A4Q"
+
 - id: "20261220-beijing-liuxianyishijie-yangxuefei-bluenote"
   date: "2026-12-20"
   city: "北京"

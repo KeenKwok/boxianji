@@ -1,3 +1,19 @@
+- id: "20261226-shanghai-suimotingxian-guinqin-erhu-pipa-sixian"
+  date: "2026-12-26"
+  city: "上海"
+  title: "海上雅乐·岁末听弦——古琴 二胡 琵琶 丝弦音乐会"
+  performers:
+    - "陆笑姿"
+    - "陈春园"
+    - "舒银"
+    - "杜婧蕾"
+    - "汪艺涵"
+  instruments:
+    - "古琴"
+    - "二胡"
+    - "琵琶"
+  link: "https://mp.weixin.qq.com/s/wl803EZ-97dsBFSRQoSOjw"
+
 - id: "20261225-chengdu-zhuguangli-yangxuefei-guitar"
   date: "2026-12-25"
   city: "成都"

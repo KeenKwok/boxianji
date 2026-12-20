@@ -1,3 +1,15 @@
+- id: "20261227-shanghai-zhepai-guzheng-yinyuehui-linglongguoyue"
+  date: "2026-12-27"
+  city: "上海"
+  title: "浙派古筝音乐会"
+  performers:
+    - "孙文妍"
+    - "何小栋"
+    - "王伊"
+  instruments:
+    - "古筝"
+  link: "https://mp.weixin.qq.com/s/W92V2EbpZl22vcA8c-wGog"
+
 - id: "20261231-guangzhou-huangpukuainian-minzujiaoxiangzhiye-zunlingzhixiu"
   date: "2026-12-31"
   city: "广州"

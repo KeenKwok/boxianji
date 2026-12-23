@@ -1,3 +1,21 @@
+- id: "20261227-chengdu-huazuoqinyun-mingjiamingqin-guinqin"
+  date: "2026-12-27"
+  city: "成都"
+  title: "淮左琴韵·名家名琴 古琴音乐会"
+  performers:
+    - "刘善教"
+    - "徐君跃"
+    - "马杰"
+    - "戴茹"
+    - "金少余"
+    - "吴明涛"
+    - "马骁"
+    - "张简"
+  instruments:
+    - "古琴"
+    - "箫"
+  link: "https://mp.weixin.qq.com/s/8m-clfUiN8bVZOXGOWaUXQ"
+
 - id: "20261227-shanghai-zhepai-guzheng-yinyuehui-linglongguoyue"
   date: "2026-12-27"
   city: "上海"

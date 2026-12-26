@@ -1,3 +1,18 @@
+- id: "20270102-yantai-jinzhongheming-chensuchao-xuemiao-pipa-ruan"
+  date: "2027-01-02"
+  city: "烟台"
+  title: "金钟和鸣—陈甦超 薛淼 琵琶、阮音乐会"
+  performers:
+    - "陈甦超"
+    - "薛淼"
+    - "杨靖"
+    - "陈疏赢"
+  instruments:
+    - "琵琶"
+    - "阮"
+    - "钢琴"
+  link: "https://mp.weixin.qq.com/s/F1pQx40W7zkD-zu5j-bRHQ"
+
 - id: "20261229-suzhou-qinweihewu-zhanhan-qiyuan-zideqinshe"
   date: "2026-12-29"
   city: "苏州"

@@ -1,3 +1,21 @@
+- id: "20270106-baoji-wanxianggexin-xinnianyinyuehui-fengmantian"
+  date: "2027-01-06"
+  city: "宝鸡"
+  title: "2027宝鸡新年音乐会《万象更新》"
+  performers:
+    - "高伟"
+    - "冯满天"
+    - "牛建党"
+    - "金伟"
+    - "晏涵"
+    - "陕西民族乐团"
+    - "陕西省广播电视民族乐团"
+  instruments:
+    - "阮"
+    - "唢呐"
+    - "二胡"
+  link: "https://mp.weixin.qq.com/s/x7LOEMUUd2XWQg0Ia568gQ"
+
 - id: "20270102-shenzhen-2027xinnianguofeng-yinyuehui-zunlingzhixiu"
   date: "2027-01-02"
   city: "深圳"
